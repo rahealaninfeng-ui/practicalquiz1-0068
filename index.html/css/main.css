@@ -1,0 +1,75 @@
+/* CSS Document */
+body {
+    background-color: #656868;
+    font-family: 'Times New Roman', Times, serif;
+}
+.plants {
+    width: 640px;
+    margin: 30px auto;
+    border: 4px solid, #f4f4ee;
+
+}
+.animals {
+    height: 140px;
+    padding-top: 30px;
+    padding-left: 20px;
+    background-image: url("../img/header.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.animals h1 {
+color: #fcf8e3;
+letter-spacing: 10px;
+margin-bottom: 0px;
+font-size: 5;
+
+}
+.animals p {
+    color: #e2d179;
+    margin-top: 0px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+.oranges {
+    width: 640px;
+    background-image: url("../img/page_bg.jpg");
+    display: flex;
+}
+.cheetah {
+    padding-left: 10px;
+    width: 480px;
+}
+.cheetah h1 {
+    font-family: 'Times New Roman', Times, serif;
+    color: #a0410d;
+}
+.cheetah {
+    font-size: medium;
+    padding-right: 10px;
+
+}
+.vegetables {
+    width: 160px;
+}
+.vegetables h3 {
+    background-color: #595438;
+    margin: 10px;
+    padding: 10px 10px;
+    color: #fcf8e3;
+}
+.vegetables p {
+    padding: 8px;
+}
+.vegetables ul li {
+    margin-bottom: 12px;
+    font-size: 11px;
+    list list-style: square;
+}
+.fruits {
+    height: 70px;
+    background-image: url("../img/footer.jpg");
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
